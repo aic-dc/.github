@@ -1,7 +1,5 @@
-# AI Commons Deployment Commitments (AIC-DC)
+# AI Commons Deployment Commitments
 
-Tools of the AIC-DC, published by the AI Commons DC Working Group.
+Formulas that turn AI deployments into commons. The AIC-DC is a standard and a licence for deploying AI in the open; this is where the AI Commons DC Working Group publishes its tools.
 
-- **[Licence Manager](https://github.com/aic-dc/licence-manager)** - prepare and keep an AIC-DC licence (pre-release). Open it at https://licencemanager.aic-dc.net/
-
-The Standard, the workshop decks and the guide to the licence's legal effect are at https://aic-dc.net/. Questions: wg@aic-dc.net.
+- **[Licence Manager](https://github.com/aic-dc/licence-manager)** - adopt and keep an AIC-DC licence in your browser, nothing leaving your computer (pre-release). Open it at https://licencemanager.aic-dc.net/
